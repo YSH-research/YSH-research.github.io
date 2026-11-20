@@ -4,6 +4,29 @@ Engineering and infrastructure work — tooling, servers, and hands-on hardware,
 
 ---
 
+## **E2E**
+
+End-to-end driving with vision-language-action (VLA) models: training, evaluation, competitions and deployment.
+
+### Competitions
+
+<div class="project-grid" markdown>
+
+<div class="project-card" markdown>
+![Track 2 score at each step](E2E/OOD-Reasoning-Challenge-2026/fig1_score_progression.png){ .project-card__thumb }
+<div class="project-card__body" markdown>
+
+[OOD Reasoning Challenge 2026 · Track 2](E2E/OOD-Reasoning-Challenge-2026/OOD-Reasoning-Challenge-2026.md){ .project-card__title }
+
+<div class="project-tags"><span class="tag">VLA</span><span class="tag">Auto-labeling</span><span class="tag">Competition</span></div>
+
+</div>
+</div>
+
+</div>
+
+---
+
 ## **Research Support**
 
 Things I build so the experiments can run: the AD stack, lab compute, and the MLOps around training.
