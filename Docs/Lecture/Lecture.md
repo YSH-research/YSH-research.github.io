@@ -21,7 +21,7 @@
 
 | Date | Category | Title | Speaker | Organization |
 |------|----------|-------|---------|--------------|
-| 2026.02.23~25 | <span style="color:blue;font-weight:bold">E2E</span>, <span style="color:goldenrod;font-weight:bold">Carla</span> | [How to E2E Evaluation in Carla Simulation with Bench2Drive & Roadrunner](Lectures/2026/2026-02-23-E2E-Carla-Bench2Drive/2026-02-23-E2E-Carla-Bench2Drive.md) | Prof. Kichun Jo | Hanyang Univ. |
+| 2026.02.23~25 | <span style="color:blue;font-weight:bold">E2E</span>, <span style="color:goldenrod;font-weight:bold">Carla</span> | [How to E2E Evaluation in Carla Simulation with Bench2Drive & Roadrunner](../Lectures/2026/2026-02-23-E2E-Carla-Bench2Drive/2026-02-23-E2E-Carla-Bench2Drive.md) | Prof. Kichun Jo | Hanyang Univ. |
 | 2026.01.27~29 | <span style="color:crimson;font-weight:bold">MATLAB</span> | MATLAB Fundamentals | - | CBNU |
 | 2026.01.10 | <span style="color:darkviolet;font-weight:bold">CATIA</span> | Vehicle Design Methodology & 3D Modeling | - | CBNU |
 
