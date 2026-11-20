@@ -9,7 +9,7 @@
 
 | Date | Competition | Result | Team / Role |
 |------|-------------|--------|-------------|
-| 2026.XX | Competition Name | — | — |
+| 2026.10 | [Physical AI AV OOD Reasoning Challenge 2026 · Track 2 (Reasoning Auto-Labeling)](../Projects/E2E/OOD-Reasoning-Challenge-2026/OOD-Reasoning-Challenge-2026.md) | Leaderboard 2nd-highest score (0.8112) | Solo · yshgit-AlpaCoC |
 
 ---
 
