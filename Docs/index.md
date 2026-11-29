@@ -54,7 +54,6 @@ Before working on VLA models, I worked on:
 
 ## **Research Interests**
 
-- **Sim-to-Real Transfer:** Bridging the reality gap for E2E autonomous models
-- **Interpretable AI:** Making neural networks' decisions explainable for safety-critical systems
-- **Data-centric AI:** Leveraging massive datasets (Waymo, nuPlan) to master complex urban driving scenarios
-- **Hybrid Systems:** Integrating formal control methods with stochastic AI models
+- **Efficient VLA deployment:** real-time driving models on in-vehicle compute
+- **Real-vehicle data:** domain transfer and labeling pipelines for new vehicles and sensors
+- **Interpretable driving:** reasoning that explains and is consistent with the planned trajectory
