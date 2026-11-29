@@ -34,13 +34,6 @@ I'm an MS student researcher working to put Vision-Language-Action (VLA) driving
 - **Real-vehicle training pipeline:** Adapting the model from public driving data to a new vehicle's cameras, including VLM-based auto-labeling of the model's driving reasoning (Chain-of-Causation).
 - **Evaluation:** Open-loop and closed-loop testing in simulation, and scoring the quality of the model's reasoning, e.g. [OOD Reasoning Challenge 2026](Projects/E2E/OOD-Reasoning-Challenge-2026/OOD-Reasoning-Challenge-2026.md), the 2nd-highest score on the public leaderboard.
 
-## **Key Expertise**
-
-- **Planning & Learning:** Deep RL (SAC), Imitation Learning, E2E Diffusion Models
-- **Control & Robotics:** Rule-based Control Logic, Vehicle Dynamics, Sim-to-Real Deployment
-- **Perception:** Camera-based Deep Learning, Sensor Fusion (Camera/LiDAR, OpenCV)
-- **Experience:** Full-stack development from autonomous driving competitions to real-vehicle integration
-
 ## **Technical Stack**
 
 - **Languages:** Python (research, ML), C++ (systems)
@@ -49,6 +42,15 @@ I'm an MS student researcher working to put Vision-Language-Action (VLA) driving
 - **Simulation & Evaluation:** AlpaSim (closed-loop, neural rendering), CARLA
 - **Autonomous Driving Stack:** ROS 2, Autoware
 - **MLOps & Tools:** MLflow, Docker, Git, Linux
+
+## **Background**
+
+Before working on VLA models, I worked on:
+
+- **Behavior planning with learning:** imitation learning + RL (SAC) on the Waymo Open Dataset, E2E diffusion planners
+- **Sim-to-real:** moving E2E models from CARLA to a real vehicle
+- **Control & perception:** rule-based control, vehicle dynamics, camera/LiDAR sensor fusion
+- **Full-stack AV:** from autonomous driving competitions to real-vehicle integration
 
 ## **Research Interests**
 
