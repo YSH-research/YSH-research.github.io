@@ -51,6 +51,7 @@ extra_css:
 
 extra_javascript:
   - Javascripts/Mathjax.js
+  - Javascripts/CopyEmail.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
 extra:
@@ -68,7 +69,7 @@ extra:
       link: https://orcid.org/REPLACE-ME
       name: ORCID
     - icon: fontawesome/solid/envelope
-      link: mailto:yshgit@gmail.com
+      link: mailto:ysh.robotics@gmail.com
       name: Email
 
 nav:

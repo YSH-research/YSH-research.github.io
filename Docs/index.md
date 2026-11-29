@@ -17,7 +17,7 @@ Bridging classical Control Theory and modern Data-driven AI for trustworthy auto
 <div class="connect-grid" markdown>
 [:fontawesome-brands-github: GitHub](https://github.com/YSH-research){ .md-button }
 [:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/suhan-yoon-028b10381){ .md-button }
-[:fontawesome-solid-envelope: Email](mailto:yshgit@gmail.com){ .md-button }
+[:fontawesome-solid-envelope: <span class="copy-email__label">Email</span>](mailto:ysh.robotics@gmail.com){ .md-button .copy-email title="ysh.robotics@gmail.com (click to copy)" }
 [:material-brain: ML Platform](https://REPLACE-ME){ .md-button }
 </div>
 
