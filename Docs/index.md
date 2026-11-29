@@ -43,11 +43,12 @@ I'm an MS student researcher working to put Vision-Language-Action (VLA) driving
 
 ## **Technical Stack**
 
-- **Languages:** C++ (Main for Systems), Python (Main for AI/Research)
-- **AI Frameworks:** PyTorch
-- **Autonomous Driving Stack:** Autoware (Open-source AD Foundation)
-- **Simulation:** CARLA (Sim-to-Real Testing Environment)
-- **Tools:** ROS 2, Git, Linux (Ubuntu), Docker
+- **Languages:** Python (research, ML), C++ (systems)
+- **ML:** PyTorch, Hugging Face Transformers, vLLM
+- **Deployment:** TensorRT, NVIDIA Model Optimizer (FP8/NVFP4), ONNX, NVIDIA Jetson Thor
+- **Simulation & Evaluation:** AlpaSim (closed-loop, neural rendering), CARLA
+- **Autonomous Driving Stack:** ROS 2, Autoware
+- **MLOps & Tools:** MLflow, Docker, Git, Linux
 
 ## **Research Interests**
 
