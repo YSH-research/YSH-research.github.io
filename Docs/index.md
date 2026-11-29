@@ -28,17 +28,11 @@ Bridging classical Control Theory and modern Data-driven AI for trustworthy auto
 
 I'm an MS student researcher working to put Vision-Language-Action (VLA) driving models on a real vehicle, building on NVIDIA's Alpamayo. I'm interested in model lightweighting for real-time in-vehicle compute and in the training pipeline for real-vehicle data.
 
-## **Research & Philosophy**
+## **Current Work**
 
-My research focuses on advanced Behavior Planning using Reinforcement Learning (RL) and End-to-End (E2E) Diffusion models.
-
-- **The Philosophy:** I believe the most reliable autonomous systems stem from a "Simple and Robust" rule-based foundation, synergized with the adaptability of modern AI.
-- **The Goal:** To develop robust, safe, and efficient systems that leverage the interpretability of classical logic and the powerful generalization of large-scale data.
-
-## **Current Focus**
-
-- **Sim-to-Real Deployment:** Deploying E2E models from CARLA simulation to Real-world vehicles
-- **Hybrid Behavior Planning:** Optimizing planning through IL (Behavior Cloning) + RL (Soft Actor-Critic) using the Waymo Open Dataset
+- **Lightweighting for in-vehicle compute:** Making Alpamayo run in real time on NVIDIA Jetson Thor through layer pruning with knowledge distillation, FP8/NVFP4 quantization, and TensorRT deployment.
+- **Real-vehicle training pipeline:** Adapting the model from public driving data to a new vehicle's cameras, including VLM-based auto-labeling of the model's driving reasoning (Chain-of-Causation).
+- **Evaluation:** Open-loop and closed-loop testing in simulation, and scoring the quality of the model's reasoning, e.g. [OOD Reasoning Challenge 2026](Projects/E2E/OOD-Reasoning-Challenge-2026/OOD-Reasoning-Challenge-2026.md), the 2nd-highest score on the public leaderboard.
 
 ## **Key Expertise**
 
