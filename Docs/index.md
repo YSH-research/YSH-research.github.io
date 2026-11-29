@@ -26,7 +26,7 @@ Bridging classical Control Theory and modern Data-driven AI for trustworthy auto
 
 ## **Who am I**
 
-MS Student Researcher specializing in Autonomous Driving. I bridge the gap between classical Control Theory and modern Data-driven AI to create trustworthy and high-performance autonomous agents.
+I'm an MS student researcher working to put Vision-Language-Action (VLA) driving models on a real vehicle, building on NVIDIA's Alpamayo. I'm interested in model lightweighting for real-time in-vehicle compute and in the training pipeline for real-vehicle data.
 
 ## **Research & Philosophy**
 
