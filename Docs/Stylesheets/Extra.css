@@ -68,6 +68,16 @@ footer {
   flex-shrink: 0;
 }
 
+/* About Me 프로필 카드: 사진 위, 이름 아래 (세로). 사진을 감싼 <p> 여백과 이름 위 여백을 줄인다 */
+.md-typeset .profile-card > p {
+  margin: 0;
+  line-height: 0;
+}
+
+.md-typeset .profile-card h3 {
+  margin-top: .2em;
+}
+
 /* 프로젝트 카드 그리드 (사진 + 제목 + 태그) */
 .md-typeset .project-grid {
   display: grid;
