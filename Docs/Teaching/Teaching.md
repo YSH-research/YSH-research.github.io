@@ -18,17 +18,3 @@
 | Semester | Role | Course Code | Course Title | Organization |
 |----------|------|-------------|--------------|--------------|
 | - | <span style="color:teal;font-weight:bold">TA</span> | - | - | CBNU |
-
-
-
-## 2024
-
-| Semester | Role | Course Code | Course Title | Organization |
-|----------|------|-------------|--------------|--------------|
-| - | <span style="color:teal;font-weight:bold">TA</span> | - | - | CBNU |
-
-## 2023
-
-| Semester | Role | Course Code | Course Title | Organization |
-|----------|------|-------------|--------------|--------------|
-| - | <span style="color:teal;font-weight:bold">TA</span> | - | - | CBNU |
