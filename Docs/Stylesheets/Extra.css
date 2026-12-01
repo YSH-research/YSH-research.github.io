@@ -313,7 +313,7 @@ footer {
 }
 
 .md-typeset .project-hero__lead {
-  max-width: 36rem;
+  max-width: 30rem;
   margin: 0 auto 1rem;
   font-size: .86rem;
   line-height: 1.6;
@@ -388,7 +388,7 @@ footer {
 /* 아이콘 카드 (Approach, Evaluation) */
 .md-typeset .icon-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
   gap: .8rem;
   margin: 1rem 0 1.4rem;
 }
