@@ -276,3 +276,360 @@ footer {
 .md-typeset > .project-tags {
   margin: 0 0 1.2rem;
 }
+
+/* ===== 프로젝트 페이지 (연구실 프로젝트 페이지 형식) ===== */
+
+/* 본문 폭: 사이드 메뉴를 숨긴 페이지에서 가운데 한 단 */
+.md-typeset .project-page {
+  max-width: 36rem;
+  margin: 0 auto;
+}
+
+.md-typeset .project-page h2 {
+  margin-top: 2.4rem;
+  font-weight: 700;
+}
+
+/* 머리: 가운데 정렬 제목 + 한 줄 요약 + 태그 + 버튼 */
+.md-typeset .project-hero {
+  text-align: center;
+  padding: .5rem 0 1.6rem;
+}
+
+.md-typeset .project-hero__eyebrow {
+  font-size: .62rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .project-hero h1.project-hero__title {
+  margin: .5rem 0 .7rem;
+  font-size: 2.1rem;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -.01em;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset .project-hero__lead {
+  max-width: 36rem;
+  margin: 0 auto 1rem;
+  font-size: .86rem;
+  line-height: 1.6;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .project-hero .project-tags {
+  justify-content: center;
+  margin: 0 0 1.1rem;
+}
+
+.md-typeset .project-hero__buttons p {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .5rem;
+  margin: 0;
+}
+
+.md-typeset .project-hero__buttons .md-button {
+  margin: 0;
+  padding: .45em 1.1em;
+  border-radius: 2rem;
+  font-size: .68rem;
+}
+
+/* 아직 없는 링크(Code, Video, Paper): 눌리지 않는 회색 버튼 */
+.md-typeset .project-hero__buttons .is-soon {
+  border-color: var(--md-default-fg-color--lightest);
+  color: var(--md-default-fg-color--light);
+  cursor: default;
+}
+
+.md-typeset .project-hero__buttons .is-soon:hover {
+  background: transparent;
+  border-color: var(--md-default-fg-color--lightest);
+  color: var(--md-default-fg-color--light);
+}
+
+/* 그림 자리: 나중에 그림으로 바꿀 빈 칸 */
+.md-typeset figure.figure-slot {
+  width: 100%;
+  margin: 1.2rem 0 1.6rem;
+}
+
+.md-typeset .figure-slot__box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  border: 1px dashed var(--md-default-fg-color--lighter);
+  border-radius: .3rem;
+  background: linear-gradient(135deg, #f3f4f7 0%, #e3e7ee 100%);
+  font-size: .6rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .figure-slot--wide .figure-slot__box {
+  aspect-ratio: 21 / 9;
+}
+
+.md-typeset .figure-slot figcaption {
+  max-width: none;
+  margin-top: .5rem;
+  font-size: .64rem;
+  color: var(--md-default-fg-color--light);
+}
+
+/* 아이콘 카드 (Approach, Evaluation) */
+.md-typeset .icon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: .8rem;
+  margin: 1rem 0 1.4rem;
+}
+
+/* 카드 4장은 한 줄에 4칸 (좁은 화면은 2칸) */
+.md-typeset .icon-grid--4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.md-typeset .icon-card {
+  padding: .9rem 1rem 1rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .3rem;
+  background: var(--md-default-bg-color);
+}
+
+.md-typeset .icon-card p {
+  margin: 0;
+}
+
+.md-typeset .icon-card .twemoji {
+  height: 1.5rem;
+  margin-bottom: .45rem;
+  color: var(--md-typeset-a-color);
+}
+
+.md-typeset .icon-card .twemoji svg {
+  width: 1.5rem;
+}
+
+.md-typeset .icon-card__title {
+  margin-bottom: .3rem;
+  font-size: .78rem;
+  font-weight: 700;
+}
+
+.md-typeset .icon-card__text {
+  font-size: .68rem;
+  line-height: 1.55;
+  color: var(--md-default-fg-color--light);
+}
+
+/* 가로 단계 그림 (Timeline): 위쪽 선 + 점 */
+.md-typeset .stepper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 1.6rem 0 1.4rem;
+}
+
+.md-typeset .step {
+  position: relative;
+  padding: 1.1rem 1rem 0 0;
+  border-top: 2px solid var(--md-default-fg-color--light);
+}
+
+.md-typeset .step__marker {
+  position: absolute;
+  top: -.5rem;
+  left: 0;
+  width: .9rem;
+  height: .9rem;
+  border: 2px solid var(--md-default-fg-color--light);
+  border-radius: 50%;
+  background: var(--md-default-fg-color--light);
+}
+
+.md-typeset .step__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4rem;
+}
+
+.md-typeset .step__name {
+  font-size: .9rem;
+  font-weight: 800;
+}
+
+.md-typeset .step__badge {
+  padding: .05rem .45rem;
+  border-radius: .8rem;
+  background: var(--md-default-fg-color--lightest);
+  font-size: .55rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .step__when {
+  margin: .2rem 0 .4rem;
+  font-size: .62rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .step__text {
+  font-size: .7rem;
+  line-height: 1.55;
+}
+
+/* 접은 단계: 선과 점을 흐리게 */
+.md-typeset .step--closed {
+  border-top-color: var(--md-default-fg-color--lighter);
+}
+
+.md-typeset .step--closed .step__marker {
+  border-color: var(--md-default-fg-color--lighter);
+  background: var(--md-default-bg-color);
+}
+
+.md-typeset .step--closed .step__text {
+  color: var(--md-default-fg-color--light);
+}
+
+/* 진행 중인 단계: 점선 + 강조색 */
+.md-typeset .step--now {
+  border-top-style: dashed;
+  border-top-color: var(--md-typeset-a-color);
+}
+
+.md-typeset .step--now .step__marker {
+  border-color: var(--md-typeset-a-color);
+  background: var(--md-typeset-a-color);
+  box-shadow: 0 0 0 .25rem color-mix(in srgb, var(--md-typeset-a-color) 20%, transparent);
+}
+
+.md-typeset .step--now .step__badge {
+  background: color-mix(in srgb, var(--md-typeset-a-color) 12%, transparent);
+  color: var(--md-typeset-a-color);
+}
+
+/* 화살표로 이은 단계 (Pipeline) */
+.md-typeset .flow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.4rem;
+  margin: 1.2rem 0 1.4rem;
+}
+
+.md-typeset .flow__step {
+  position: relative;
+  padding: .8rem .85rem .9rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .3rem;
+  background: var(--md-default-bg-color);
+}
+
+.md-typeset .flow__step:not(:last-child)::after {
+  content: "→";
+  position: absolute;
+  top: 50%;
+  right: -1.15rem;
+  transform: translateY(-50%);
+  font-size: .9rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .flow__num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.3rem;
+  height: 1.3rem;
+  margin-bottom: .4rem;
+  border-radius: 50%;
+  background: var(--md-typeset-a-color);
+  font-size: .62rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.md-typeset .flow__title {
+  margin-bottom: .25rem;
+  font-size: .76rem;
+  font-weight: 700;
+}
+
+.md-typeset .flow__text {
+  font-size: .64rem;
+  line-height: 1.5;
+  color: var(--md-default-fg-color--light);
+}
+
+/* '나중에 추가' 안내 상자 */
+.md-typeset .soon-note {
+  padding: .8rem 1rem;
+  border-left: 3px solid var(--md-default-fg-color--lighter);
+  border-radius: 0 .3rem .3rem 0;
+  background: var(--md-default-fg-color--lightest);
+  font-size: .7rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .soon-note p {
+  margin: 0;
+}
+
+/* 좁은 화면: 단계 그림과 화살표 단계를 세로로 */
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .project-hero h1.project-hero__title {
+    font-size: 1.6rem;
+  }
+
+  .md-typeset .stepper {
+    grid-template-columns: 1fr;
+  }
+
+  .md-typeset .step {
+    padding: 0 0 1.3rem 1.3rem;
+    border-top: 0;
+    border-left: 2px solid var(--md-default-fg-color--light);
+  }
+
+  .md-typeset .step--closed {
+    border-left-color: var(--md-default-fg-color--lighter);
+  }
+
+  .md-typeset .step--now {
+    border-left-style: dashed;
+    border-left-color: var(--md-typeset-a-color);
+  }
+
+  .md-typeset .step__marker {
+    top: 0;
+    left: -.55rem;
+  }
+
+  .md-typeset .flow {
+    grid-template-columns: 1fr;
+  }
+
+  .md-typeset .icon-grid--4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .md-typeset .flow__step:not(:last-child)::after {
+    content: "↓";
+    top: auto;
+    right: auto;
+    bottom: -1.3rem;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
