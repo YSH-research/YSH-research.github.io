@@ -172,3 +172,97 @@ footer {
   line-height: 1.7;
   white-space: nowrap;
 }
+/* 대표 프로젝트 액자 카드 (Research 맨 위): 왼쪽 그림, 오른쪽 설명 */
+.md-typeset .feature-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.2rem;
+  margin: 1rem 0 2.5rem;
+}
+
+.md-typeset .feature-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  overflow: hidden;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: .3rem;
+  background: var(--md-default-bg-color);
+  box-shadow: 0 .1rem .4rem rgba(0, 0, 0, .06);
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+
+.md-typeset .feature-card:hover {
+  transform: translateY(-.08rem);
+  border-color: var(--md-default-fg-color--light);
+  box-shadow: 0 .25rem .8rem rgba(0, 0, 0, .12);
+}
+
+/* 마크다운 그림이 <p> 로 감싸여도 그림이 바로 그리드 칸이 되도록 */
+.md-typeset .feature-card > p {
+  display: contents;
+}
+
+.md-typeset .feature-card__thumb {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 11rem;
+  object-fit: cover;
+  margin: 0;
+  background: linear-gradient(135deg, #eceef3 0%, #d3d8e3 100%);
+}
+
+.md-typeset .feature-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  padding: 1rem 1.2rem 1.1rem;
+}
+
+.md-typeset .feature-card p {
+  margin: 0;
+}
+
+.md-typeset .feature-card__meta {
+  font-size: .6rem;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .feature-card__title {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.md-typeset a.feature-card__title {
+  color: var(--md-default-fg-color);
+}
+
+/* 제목 링크를 액자 전체로 확장 */
+.md-typeset a.feature-card__title::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.md-typeset .feature-card__desc {
+  font-size: .72rem;
+  line-height: 1.55;
+  color: var(--md-default-fg-color--light);
+}
+
+/* 좁은 화면에서는 그림 위, 설명 아래 */
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .feature-card {
+    grid-template-columns: 1fr;
+  }
+
+  .md-typeset .feature-card__thumb {
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+  }
+}
