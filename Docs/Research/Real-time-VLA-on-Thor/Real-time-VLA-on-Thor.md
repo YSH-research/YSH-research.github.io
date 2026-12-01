@@ -1,11 +1,10 @@
 # **Real-time VLA on Jetson Thor**
 
-| | |
-|---|---|
-| **Period** | Sep 2026 – present |
-| **Status** | Ongoing |
-| **Target** | NVIDIA Jetson Thor (in-vehicle compute) |
-| **Topics** | Layer pruning · Knowledge distillation · FP8/NVFP4 quantization · TensorRT |
+| Period | Status | Target |
+|---|---|---|
+| Sep 2026 – present | Ongoing | NVIDIA Jetson Thor (in-vehicle compute) |
+
+<div class="project-tags"><span class="tag">VLA</span><span class="tag">Pruning</span><span class="tag">Distillation</span><span class="tag">Quantization</span><span class="tag">TensorRT</span></div>
 
 <div class="project-card__thumb project-card__thumb--empty">Image coming soon</div>
 

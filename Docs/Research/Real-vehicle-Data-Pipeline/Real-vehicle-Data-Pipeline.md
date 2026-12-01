@@ -1,11 +1,10 @@
 # **Real-vehicle Data Pipeline**
 
-| | |
-|---|---|
-| **Period** | Jun 2026 – present |
-| **Status** | Ongoing |
-| **Target** | A new vehicle with its own camera rig |
-| **Topics** | Data conversion · VLM auto-labeling · Chain-of-Causation · Domain transfer |
+| Period | Status | Target |
+|---|---|---|
+| Jun 2026 – present | Ongoing | A new vehicle with its own camera rig |
+
+<div class="project-tags"><span class="tag">VLA</span><span class="tag">Auto-labeling</span><span class="tag">Chain-of-Causation</span><span class="tag">Domain transfer</span></div>
 
 <div class="project-card__thumb project-card__thumb--empty">Image coming soon</div>
 
