@@ -271,3 +271,8 @@ footer {
 .md-typeset .feature-card__thumb.project-card__thumb--empty {
   display: flex;
 }
+
+/* 프로젝트 페이지 머리의 태그 줄: 아래 그림과 띄우기 */
+.md-typeset > .project-tags {
+  margin: 0 0 1.2rem;
+}
