@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # **Research**
 
 Vision-language-action (VLA) models for autonomous driving: making them run on in-vehicle compute and training them for a real vehicle. Earlier work on diffusion planning and reinforcement learning is listed below.
