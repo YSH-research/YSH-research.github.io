@@ -75,7 +75,7 @@ extra:
 nav:
   - Home: index.md
   - Research: Research/Research.md
-  - Projects: Projects/Projects.md
+  - Engineering: Projects/Projects.md
   - Study: Study/Study.md
   - Lectures: Lecture/Lecture.md
   - Teaching: Teaching/Teaching.md
