@@ -266,3 +266,8 @@ footer {
     aspect-ratio: 16 / 9;
   }
 }
+
+/* 액자 카드 안의 '그림 준비 중' 자리표시도 가운데 정렬 */
+.md-typeset .feature-card__thumb.project-card__thumb--empty {
+  display: flex;
+}
