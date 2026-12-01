@@ -1,12 +1,50 @@
 # **Research**
 
-My research in autonomous driving — reinforcement learning, end-to-end diffusion planning, and large-scale closed-loop benchmarking.
+Vision-language-action (VLA) models for autonomous driving: making them run on in-vehicle compute and training them for a real vehicle. Earlier work on diffusion planning and reinforcement learning is listed below.
 
 ---
 
-## **Main Research**
+## **Projects**
 
-Topics I am pushing toward a paper: full training runs, ablations, and closed-loop evaluation.
+<div class="feature-grid" markdown>
+
+<div class="feature-card" markdown>
+<div class="feature-card__thumb project-card__thumb--empty">Image coming soon</div>
+<div class="feature-card__body" markdown>
+
+<div class="feature-card__meta">Sep 2026 – present · Ongoing</div>
+
+[Real-time VLA on Jetson Thor](Real-time-VLA-on-Thor/Real-time-VLA-on-Thor.md){ .feature-card__title }
+
+<div class="feature-card__desc">Layer pruning with knowledge distillation, FP8/NVFP4 quantization and TensorRT, so that a 10B driving VLA runs in real time on in-vehicle compute.</div>
+
+<div class="project-tags"><span class="tag">VLA</span><span class="tag">Pruning</span><span class="tag">Distillation</span><span class="tag">Quantization</span><span class="tag">TensorRT</span></div>
+
+</div>
+</div>
+
+<div class="feature-card" markdown>
+<div class="feature-card__thumb project-card__thumb--empty">Image coming soon</div>
+<div class="feature-card__body" markdown>
+
+<div class="feature-card__meta">Jun 2026 – present · Ongoing</div>
+
+[Real-vehicle Data Pipeline](Real-vehicle-Data-Pipeline/Real-vehicle-Data-Pipeline.md){ .feature-card__title }
+
+<div class="feature-card__desc">From raw vehicle logs to training data with reasoning labels (VLM auto-labeling), and adapting the model to a new camera rig.</div>
+
+<div class="project-tags"><span class="tag">VLA</span><span class="tag">Auto-labeling</span><span class="tag">Chain-of-Causation</span><span class="tag">Domain transfer</span></div>
+
+</div>
+</div>
+
+</div>
+
+---
+
+## **Earlier Work**
+
+Studies and experiments from before the VLA work.
 
 | Project | Topic | Tags |
 | --- | --- | --- |
