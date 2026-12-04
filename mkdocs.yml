@@ -45,6 +45,15 @@ plugins:
   - glightbox:
       skip_classes:
         - project-card__thumb
+  - redirects:
+      redirect_maps:
+        Presentations/Lab-seminars.md: Presentations/Seminars/Seminars.md
+        Presentations/Academic-seminars.md: Presentations/Seminars/Seminars.md
+        Presentations/Assets/2026-01-29/2026-01-29.md: Presentations/Seminars/2026-01-29/2026-01-29.md
+        Presentations/Assets/2026-02-13/2026-02-13.md: Presentations/Seminars/2026-02-13/2026-02-13.md
+        Presentations/Assets/2026-02-27/2026-02-27.md: Presentations/Seminars/2026-02-27/2026-02-27.md
+        Presentations/Assets/2026-03-20/2026-03-20.md: Presentations/Seminars/2026-03-20/2026-03-20.md
+        Presentations/Assets/2026-04-03/2026-04-03.md: Presentations/Seminars/2026-04-03/2026-04-03.md
 
 extra_css:
   - Stylesheets/Extra.css
