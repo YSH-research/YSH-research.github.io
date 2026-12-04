@@ -661,3 +661,64 @@ footer {
   border: 1px solid var(--md-default-fg-color--lighter);
   border-radius: .2rem;
 }
+
+/* ===== 세미나 기록 (Seminar archive): 세미나 페이지와 archive 페이지 ===== */
+
+/* 세미나 페이지: 슬라이드 한 장 = 그림 + 아래 작은 번호 */
+.md-typeset .project-page--seminar .talk-slides figure {
+  margin: 0 0 1.1rem;
+}
+
+.md-typeset .project-page--seminar .talk-slides figure p {
+  margin: 0;
+}
+
+.md-typeset .project-page--seminar .talk-slides figcaption {
+  margin: .25rem 0 0;
+  max-width: none;
+  font-size: .6rem;
+  text-align: right;
+  color: var(--md-default-fg-color--light);
+}
+
+/* 'Figure sources'의 슬라이드 링크로 갔을 때 그림이 머리글에 가리지 않게 */
+.md-typeset .project-page--seminar .talk-slides figure[id] {
+  scroll-margin-top: 4rem;
+}
+
+/* 이 세미나가 들어간 Featured talk 안내 */
+.md-typeset .seminar-featured {
+  margin: 1.2rem 0 0;
+  padding: .7rem 1rem;
+  border-left: 3px solid var(--md-typeset-a-color);
+  border-radius: 0 .3rem .3rem 0;
+  background: var(--md-default-fg-color--lightest);
+  font-size: .72rem;
+}
+
+.md-typeset .seminar-featured p {
+  margin: 0;
+}
+
+/* 빼 놓은 슬라이드 안내 (템플릿 장, 빈 장, 반복 장) */
+.md-typeset .seminar-skipped {
+  font-size: .66rem;
+  color: var(--md-default-fg-color--light);
+}
+
+/* 앞뒤 세미나로 가는 줄 */
+.md-typeset .seminar-nav {
+  margin: 2.4rem 0 0;
+  padding-top: .8rem;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+  font-size: .7rem;
+  text-align: center;
+}
+
+/* archive 페이지: 개수 한 줄과 연도별 표 */
+.md-typeset .archive-count {
+  margin: -.2rem 0 1rem;
+  font-size: .66rem;
+  letter-spacing: .03em;
+  color: var(--md-default-fg-color--light);
+}
