@@ -84,6 +84,17 @@ I rebuilt it in English in December 2026, based on my lab seminars from December
 
 </div>
 
+## Built from these seminars
+
+Each lab seminar has its own page with the original slides (most in Korean) and a PDF.
+
+- [18 Dec 2025: End-to-end driving survey and VAD inside Autoware](../../Seminars/2025-12-18/2025-12-18.md)
+- [13 Feb 2026: Diffusion-Planner analysis and end-to-end driving inside Autoware](../../Seminars/2026-02-13/2026-02-13.md)
+- [20 Mar 2026: 3DGS, Alpamayo 1.5, RL fine-tuning and a camera-FOV test](../../Seminars/2026-03-20/2026-03-20.md)
+- [3 Apr 2026: Alpamayo fine-tuning plan and GenAD with TensorRT](../../Seminars/2026-04-03/2026-04-03.md)
+- [17 Apr 2026: TensorRT end-to-end models in Autoware: GenAD and DriveTransformer](../../Seminars/2026-04-17/2026-04-17.md)
+- [8 Jun 2026: Hybrid end-to-end and rule-based driving in Autoware: TensorRT parity and a Simplex safety layer](../../Seminars/2026-06-08/2026-06-08.md)
+
 [:material-arrow-left: All presentations](../../Presentations.md)
 
 </div>

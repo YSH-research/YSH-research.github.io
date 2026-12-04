@@ -69,6 +69,17 @@ I rebuilt it in English in December 2026, based on my lab seminars of 2025. The 
 
 </div>
 
+## Built from these seminars
+
+Each lab seminar has its own page with the original slides (most in Korean) and a PDF.
+
+- [5 Sep 2025: Simulink–ROS 2 reference node for MPC and a first RL attempt in CARLA](../../Seminars/2025-09-05/2025-09-05.md)
+- [22 Sep 2025: Open-source RL vs MPC in CARLA](../../Seminars/2025-09-22/2025-09-22.md)
+- [27 Oct 2025: Imitation + RL: CARLA Leaderboard setup and the Waymo tools](../../Seminars/2025-10-27/2025-10-27.md)
+- [3 Nov 2025: Waymax and a first behaviour-cloning policy](../../Seminars/2025-11-03/2025-11-03.md)
+- [24 Nov 2025: Behaviour cloning works in V-Max; a plan for offline + online RL](../../Seminars/2025-11-24/2025-11-24.md)
+- [9 Jan 2026: 2025 recap, research goal and DiffusionDrive](../../Seminars/2026-01-09/2026-01-09.md)
+
 [:material-arrow-left: All presentations](../../Presentations.md)
 
 </div>

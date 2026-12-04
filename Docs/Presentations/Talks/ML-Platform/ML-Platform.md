@@ -63,6 +63,12 @@ I rebuilt it in English in December 2026, based on my lab seminars from January 
 
 </div>
 
+## Built from these seminars
+
+Each lab seminar has its own page with the original slides (most in Korean) and a PDF.
+
+- [29 Jan 2026: Diffusion-model planning for end-to-end driving: research goal and workflow](../../Seminars/2026-01-29/2026-01-29.md)
+
 [:material-arrow-left: All presentations](../../Presentations.md)
 
 </div>
