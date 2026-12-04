@@ -1,0 +1,724 @@
+/* 화면 너비를 넓게 설정 */
+.md-grid {
+    max-width: 85%;
+    /* 화면의 96%까지 사용 */
+    margin-right: auto;
+    margin-left: auto;
+}
+
+/* 글씨 크기를 조금 키워서 시원하게 보기 (선택 사항) */
+html {
+    font-size: 150%;
+}
+
+.md-header-nav .md-logo img {
+  height: 5rem;
+}
+
+/* Hide footer */
+.md-footer {
+  display: none !important;
+}
+
+.md-footer-meta {
+  display: none !important;
+}
+
+footer {
+  display: none !important;
+}
+
+/* About Me 프로필의 Connect 버튼 줄: 크기를 맞춘 격자로 정렬 */
+.md-typeset .connect-label {
+  margin: 1em 0 .4em;
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .connect-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+  gap: .4rem;
+  margin: 0;
+}
+
+/* Material 기본 마진을 지워야 줄이 흐르지 않고 격자에 맞는다 */
+.md-typeset .connect-grid .md-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .35rem;
+  margin: 0;
+  padding: .35rem .6rem;
+  font-size: .7rem;
+  white-space: nowrap;
+}
+
+/* 마크다운이 링크들을 <p> 하나로 묶어도 버튼 각각이 격자 항목이 되게 */
+.md-typeset .connect-grid p {
+  display: contents;
+}
+
+.md-typeset .connect-grid .md-button svg {
+  width: .9em;
+  height: .9em;
+  flex-shrink: 0;
+}
+
+/* About Me 프로필 카드: 사진 위, 이름 아래 (세로). 사진을 감싼 <p> 여백과 이름 위 여백을 줄인다 */
+.md-typeset .profile-card > p {
+  margin: 0;
+  line-height: 0;
+}
+
+.md-typeset .profile-card h3 {
+  margin-top: .2em;
+}
+
+/* 프로젝트 카드 그리드 (사진 + 제목 + 태그) */
+.md-typeset .project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+  gap: .8rem;
+  margin: 1rem 0 2rem;
+}
+
+.md-typeset .project-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .2rem;
+  background: var(--md-default-bg-color);
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+
+.md-typeset .project-card:hover {
+  transform: translateY(-.08rem);
+  border-color: var(--md-default-fg-color--light);
+  box-shadow: 0 .15rem .5rem rgba(0, 0, 0, .12);
+}
+
+/* 썸네일: 사진이 있든 없든 16:9 로 고정 */
+.md-typeset .project-card__thumb {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin: 0;
+  background: linear-gradient(135deg, #eceef3 0%, #d3d8e3 100%);
+}
+
+/* 아직 사진이 없는 카드용 */
+.md-typeset .project-card__thumb--empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: .55rem;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .project-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: .4rem;
+  padding: .55rem .65rem .65rem;
+}
+
+.md-typeset .project-card__title {
+  font-size: .78rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.md-typeset a.project-card__title {
+  color: var(--md-default-fg-color);
+}
+
+/* 제목 링크를 카드 전체로 확장해 어디를 눌러도 이동 */
+.md-typeset a.project-card__title::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+/* 카드 안에서 마크다운이 만드는 <p> 기본 여백 제거 */
+.md-typeset .project-card p {
+  margin: 0;
+}
+
+/* 태그는 제목 길이와 무관하게 항상 카드 바닥에 정렬 */
+.md-typeset .project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem;
+  margin-top: auto;
+}
+
+.md-typeset .project-tags .tag {
+  padding: .1rem .35rem;
+  border-radius: .8rem;
+  background: var(--md-default-fg-color--lightest);
+  color: var(--md-default-fg-color--light);
+  font-size: .55rem;
+  line-height: 1.7;
+  white-space: nowrap;
+}
+/* 대표 프로젝트 액자 카드 (Research 맨 위): 왼쪽 그림, 오른쪽 설명 */
+.md-typeset .feature-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.2rem;
+  margin: 1rem 0 2.5rem;
+}
+
+.md-typeset .feature-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  overflow: hidden;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: .3rem;
+  background: var(--md-default-bg-color);
+  box-shadow: 0 .1rem .4rem rgba(0, 0, 0, .06);
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+
+.md-typeset .feature-card:hover {
+  transform: translateY(-.08rem);
+  border-color: var(--md-default-fg-color--light);
+  box-shadow: 0 .25rem .8rem rgba(0, 0, 0, .12);
+}
+
+/* 마크다운 그림이 <p> 로 감싸여도 그림이 바로 그리드 칸이 되도록 */
+.md-typeset .feature-card > p {
+  display: contents;
+}
+
+.md-typeset .feature-card__thumb {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 11rem;
+  object-fit: cover;
+  margin: 0;
+  background: linear-gradient(135deg, #eceef3 0%, #d3d8e3 100%);
+}
+
+.md-typeset .feature-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  padding: 1rem 1.2rem 1.1rem;
+}
+
+.md-typeset .feature-card p {
+  margin: 0;
+}
+
+.md-typeset .feature-card__meta {
+  font-size: .6rem;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .feature-card__title {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.md-typeset a.feature-card__title {
+  color: var(--md-default-fg-color);
+}
+
+/* 제목 링크를 액자 전체로 확장 */
+.md-typeset a.feature-card__title::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.md-typeset .feature-card__desc {
+  font-size: .72rem;
+  line-height: 1.55;
+  color: var(--md-default-fg-color--light);
+}
+
+/* 좁은 화면에서는 그림 위, 설명 아래 */
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .feature-card {
+    grid-template-columns: 1fr;
+  }
+
+  .md-typeset .feature-card__thumb {
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+  }
+}
+
+/* 액자 카드 안의 '그림 준비 중' 자리표시도 가운데 정렬 */
+.md-typeset .feature-card__thumb.project-card__thumb--empty {
+  display: flex;
+}
+
+/* 프로젝트 페이지 머리의 태그 줄: 아래 그림과 띄우기 */
+.md-typeset > .project-tags {
+  margin: 0 0 1.2rem;
+}
+
+/* ===== 프로젝트 페이지 (연구실 프로젝트 페이지 형식) ===== */
+
+/* 본문 폭: 사이드 메뉴를 숨긴 페이지에서 가운데 한 단 */
+.md-typeset .project-page {
+  max-width: 36rem;
+  margin: 0 auto;
+}
+
+.md-typeset .project-page h2 {
+  margin-top: 2.4rem;
+  font-weight: 700;
+}
+
+/* 머리: 가운데 정렬 제목 + 한 줄 요약 + 태그 + 버튼 */
+.md-typeset .project-hero {
+  text-align: center;
+  padding: .5rem 0 1.6rem;
+}
+
+.md-typeset .project-hero__eyebrow {
+  font-size: .62rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .project-hero h1.project-hero__title {
+  margin: .5rem 0 .7rem;
+  font-size: 2.1rem;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -.01em;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset .project-hero__lead {
+  max-width: 30rem;
+  margin: 0 auto 1rem;
+  font-size: .86rem;
+  line-height: 1.6;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .project-hero .project-tags {
+  justify-content: center;
+  margin: 0 0 1.1rem;
+}
+
+.md-typeset .project-hero__buttons p {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .5rem;
+  margin: 0;
+}
+
+.md-typeset .project-hero__buttons .md-button {
+  margin: 0;
+  padding: .45em 1.1em;
+  border-radius: 2rem;
+  font-size: .68rem;
+}
+
+/* 아직 없는 링크(Code, Video, Paper): 눌리지 않는 회색 버튼 */
+.md-typeset .project-hero__buttons .is-soon {
+  border-color: var(--md-default-fg-color--lightest);
+  color: var(--md-default-fg-color--light);
+  cursor: default;
+}
+
+.md-typeset .project-hero__buttons .is-soon:hover {
+  background: transparent;
+  border-color: var(--md-default-fg-color--lightest);
+  color: var(--md-default-fg-color--light);
+}
+
+/* 그림 자리: 나중에 그림으로 바꿀 빈 칸 */
+.md-typeset figure.figure-slot {
+  width: 100%;
+  margin: 1.2rem 0 1.6rem;
+}
+
+.md-typeset .figure-slot__box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  border: 1px dashed var(--md-default-fg-color--lighter);
+  border-radius: .3rem;
+  background: linear-gradient(135deg, #f3f4f7 0%, #e3e7ee 100%);
+  font-size: .6rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .figure-slot--wide .figure-slot__box {
+  aspect-ratio: 21 / 9;
+}
+
+.md-typeset .figure-slot figcaption {
+  max-width: none;
+  margin-top: .5rem;
+  font-size: .64rem;
+  color: var(--md-default-fg-color--light);
+}
+
+/* 아이콘 카드 (Approach, Evaluation) */
+.md-typeset .icon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  gap: .8rem;
+  margin: 1rem 0 1.4rem;
+}
+
+/* 카드 4장은 한 줄에 4칸 (좁은 화면은 2칸) */
+.md-typeset .icon-grid--4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.md-typeset .icon-card {
+  padding: .9rem 1rem 1rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .3rem;
+  background: var(--md-default-bg-color);
+}
+
+.md-typeset .icon-card p {
+  margin: 0;
+}
+
+.md-typeset .icon-card .twemoji {
+  height: 1.5rem;
+  margin-bottom: .45rem;
+  color: var(--md-typeset-a-color);
+}
+
+.md-typeset .icon-card .twemoji svg {
+  width: 1.5rem;
+}
+
+.md-typeset .icon-card__title {
+  margin-bottom: .3rem;
+  font-size: .78rem;
+  font-weight: 700;
+}
+
+.md-typeset .icon-card__text {
+  font-size: .68rem;
+  line-height: 1.55;
+  color: var(--md-default-fg-color--light);
+}
+
+/* 가로 단계 그림 (Timeline): 위쪽 선 + 점 */
+.md-typeset .stepper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 1.6rem 0 1.4rem;
+}
+
+.md-typeset .step {
+  position: relative;
+  padding: 1.1rem 1rem 0 0;
+  border-top: 2px solid var(--md-default-fg-color--light);
+}
+
+.md-typeset .step__marker {
+  position: absolute;
+  top: -.5rem;
+  left: 0;
+  width: .9rem;
+  height: .9rem;
+  border: 2px solid var(--md-default-fg-color--light);
+  border-radius: 50%;
+  background: var(--md-default-fg-color--light);
+}
+
+.md-typeset .step__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4rem;
+}
+
+.md-typeset .step__name {
+  font-size: .9rem;
+  font-weight: 800;
+}
+
+.md-typeset .step__badge {
+  padding: .05rem .45rem;
+  border-radius: .8rem;
+  background: var(--md-default-fg-color--lightest);
+  font-size: .55rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .step__when {
+  margin: .2rem 0 .4rem;
+  font-size: .62rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .step__text {
+  font-size: .7rem;
+  line-height: 1.55;
+}
+
+/* 접은 단계: 선과 점을 흐리게 */
+.md-typeset .step--closed {
+  border-top-color: var(--md-default-fg-color--lighter);
+}
+
+.md-typeset .step--closed .step__marker {
+  border-color: var(--md-default-fg-color--lighter);
+  background: var(--md-default-bg-color);
+}
+
+.md-typeset .step--closed .step__text {
+  color: var(--md-default-fg-color--light);
+}
+
+/* 진행 중인 단계: 점선 + 강조색 */
+.md-typeset .step--now {
+  border-top-style: dashed;
+  border-top-color: var(--md-typeset-a-color);
+}
+
+.md-typeset .step--now .step__marker {
+  border-color: var(--md-typeset-a-color);
+  background: var(--md-typeset-a-color);
+  box-shadow: 0 0 0 .25rem color-mix(in srgb, var(--md-typeset-a-color) 20%, transparent);
+}
+
+.md-typeset .step--now .step__badge {
+  background: color-mix(in srgb, var(--md-typeset-a-color) 12%, transparent);
+  color: var(--md-typeset-a-color);
+}
+
+/* 화살표로 이은 단계 (Pipeline) */
+.md-typeset .flow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.4rem;
+  margin: 1.2rem 0 1.4rem;
+}
+
+.md-typeset .flow__step {
+  position: relative;
+  padding: .8rem .85rem .9rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .3rem;
+  background: var(--md-default-bg-color);
+}
+
+.md-typeset .flow__step:not(:last-child)::after {
+  content: "→";
+  position: absolute;
+  top: 50%;
+  right: -1.15rem;
+  transform: translateY(-50%);
+  font-size: .9rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .flow__num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.3rem;
+  height: 1.3rem;
+  margin-bottom: .4rem;
+  border-radius: 50%;
+  background: var(--md-typeset-a-color);
+  font-size: .62rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.md-typeset .flow__title {
+  margin-bottom: .25rem;
+  font-size: .76rem;
+  font-weight: 700;
+}
+
+.md-typeset .flow__text {
+  font-size: .64rem;
+  line-height: 1.5;
+  color: var(--md-default-fg-color--light);
+}
+
+/* '나중에 추가' 안내 상자 */
+.md-typeset .soon-note {
+  padding: .8rem 1rem;
+  border-left: 3px solid var(--md-default-fg-color--lighter);
+  border-radius: 0 .3rem .3rem 0;
+  background: var(--md-default-fg-color--lightest);
+  font-size: .7rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .soon-note p {
+  margin: 0;
+}
+
+/* 좁은 화면: 단계 그림과 화살표 단계를 세로로 */
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .project-hero h1.project-hero__title {
+    font-size: 1.6rem;
+  }
+
+  .md-typeset .stepper {
+    grid-template-columns: 1fr;
+  }
+
+  .md-typeset .step {
+    padding: 0 0 1.3rem 1.3rem;
+    border-top: 0;
+    border-left: 2px solid var(--md-default-fg-color--light);
+  }
+
+  .md-typeset .step--closed {
+    border-left-color: var(--md-default-fg-color--lighter);
+  }
+
+  .md-typeset .step--now {
+    border-left-style: dashed;
+    border-left-color: var(--md-typeset-a-color);
+  }
+
+  .md-typeset .step__marker {
+    top: 0;
+    left: -.55rem;
+  }
+
+  .md-typeset .flow {
+    grid-template-columns: 1fr;
+  }
+
+  .md-typeset .icon-grid--4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .md-typeset .flow__step:not(:last-child)::after {
+    content: "↓";
+    top: auto;
+    right: auto;
+    bottom: -1.3rem;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+/* ===== 발표 (Presentations): 발표 카드와 발표 페이지 ===== */
+
+/* 발표 카드: 슬라이드를 자르지 않고 통째로 보여 주기 */
+.md-typeset .feature-card--talk .feature-card__thumb {
+  box-sizing: border-box;
+  padding: .6rem;
+  object-fit: contain;
+  background: var(--md-default-fg-color--lightest);
+}
+
+/* 발표 페이지: 슬라이드 글자가 읽히도록 본문 폭을 조금 넓게 */
+.md-typeset .project-page--talk {
+  max-width: 46rem;
+}
+
+/* 슬라이드 그림: 한 장씩 세로로, 얇은 테두리 */
+.md-typeset .talk-slides p {
+  margin: 0 0 1rem;
+}
+
+.md-typeset .talk-slides img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: .2rem;
+}
+
+/* ===== 세미나 기록 (Seminar archive): 세미나 페이지와 archive 페이지 ===== */
+
+/* 세미나 페이지: 슬라이드 한 장 = 그림 + 아래 작은 번호 */
+.md-typeset .project-page--seminar .talk-slides figure {
+  margin: 0 0 1.1rem;
+}
+
+.md-typeset .project-page--seminar .talk-slides figure p {
+  margin: 0;
+}
+
+.md-typeset .project-page--seminar .talk-slides figcaption {
+  margin: .25rem 0 0;
+  max-width: none;
+  font-size: .6rem;
+  text-align: right;
+  color: var(--md-default-fg-color--light);
+}
+
+/* 'Figure sources'의 슬라이드 링크로 갔을 때 그림이 머리글에 가리지 않게 */
+.md-typeset .project-page--seminar .talk-slides figure[id] {
+  scroll-margin-top: 4rem;
+}
+
+/* 이 세미나가 들어간 Featured talk 안내 */
+.md-typeset .seminar-featured {
+  margin: 1.2rem 0 0;
+  padding: .7rem 1rem;
+  border-left: 3px solid var(--md-typeset-a-color);
+  border-radius: 0 .3rem .3rem 0;
+  background: var(--md-default-fg-color--lightest);
+  font-size: .72rem;
+}
+
+.md-typeset .seminar-featured p {
+  margin: 0;
+}
+
+/* 빼 놓은 슬라이드 안내 (템플릿 장, 빈 장, 반복 장) */
+.md-typeset .seminar-skipped {
+  font-size: .66rem;
+  color: var(--md-default-fg-color--light);
+}
+
+/* 앞뒤 세미나로 가는 줄 */
+.md-typeset .seminar-nav {
+  margin: 2.4rem 0 0;
+  padding-top: .8rem;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+  font-size: .7rem;
+  text-align: center;
+}
+
+/* archive 페이지: 개수 한 줄과 연도별 표 */
+.md-typeset .archive-count {
+  margin: -.2rem 0 1rem;
+  font-size: .66rem;
+  letter-spacing: .03em;
+  color: var(--md-default-fg-color--light);
+}
