@@ -81,6 +81,13 @@ extra:
       link: mailto:ysh.robotics@gmail.com
       name: Email
 
+# Engineering pages kept in the repo but left out of the site while the tab is under construction
+exclude_docs: |
+  /Projects/Autoware/
+  /Projects/Computer-Resource-Management/
+  /Projects/DevOps/
+  /Projects/LLM/
+
 nav:
   - Home: index.md
   - Research: Research/Research.md
