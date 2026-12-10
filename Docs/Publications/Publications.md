@@ -1,6 +1,11 @@
-# Publications
+---
+hide:
+  - navigation
+  - toc
+---
 
-List your publications here.
+# **Publications**
 
-- **Author(s). (Year). Title of the article. *Title of the Journal*, Volume(Issue), pages.**
-- *[Conference]* Author(s). (Year). *Title of the paper*. Paper presented at the Name of the Conference, City, State.
+<div class="soon-note" markdown>
+:material-hammer-wrench: This page is under construction.
+</div>

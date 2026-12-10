@@ -1,5 +1,11 @@
-# CV
+---
+hide:
+  - navigation
+  - toc
+---
 
-<iframe src="assets/cv.pdf" width="100%" height="800px" style="border: none;"></iframe>
+# **CV**
 
-[PDF Download](assets/cv.pdf)
+<div class="soon-note" markdown>
+:material-hammer-wrench: This page is under construction.
+</div>
