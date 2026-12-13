@@ -19,7 +19,7 @@ hide:
 
 <div class="project-hero__buttons" markdown>
 
-[:material-brain: ML Platform](https://ysh-research.github.io/ml-platform/){ .md-button .md-button--primary } <span class="md-button is-soon">:fontawesome-brands-github: Code (soon)</span> <span class="md-button is-soon">:material-file-document-outline: Paper (soon)</span> <span class="md-button is-soon">:material-play-circle-outline: Video (soon)</span>
+[:material-brain: ML Platform](https://ysh-research.github.io/YSH-research-ml-platform-public/){ .md-button .md-button--primary } <span class="md-button is-soon">:fontawesome-brands-github: Code (soon)</span> <span class="md-button is-soon">:material-file-document-outline: Paper (soon)</span> <span class="md-button is-soon">:material-play-circle-outline: Video (soon)</span>
 
 </div>
 
@@ -128,7 +128,7 @@ Side track: quantization and TensorRT kernel work on the smaller Alpamayo 2 Edge
 
 Every training and evaluation run is logged in my experiment hub. A public copy with the
 settings and code links (result values hidden) is at
-[ML Platform](https://ysh-research.github.io/ml-platform/).
+[ML Platform](https://ysh-research.github.io/YSH-research-ml-platform-public/).
 
 <figure class="figure-slot">
 <div class="figure-slot__box">Figure: experiment hub</div>

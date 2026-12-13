@@ -54,6 +54,7 @@ plugins:
         Presentations/Assets/2026-02-27/2026-02-27.md: Presentations/Seminars/2026-02-27/2026-02-27.md
         Presentations/Assets/2026-03-20/2026-03-20.md: Presentations/Seminars/2026-03-20/2026-03-20.md
         Presentations/Assets/2026-04-03/2026-04-03.md: Presentations/Seminars/2026-04-03/2026-04-03.md
+        ml-platform/index.md: https://ysh-research.github.io/YSH-research-ml-platform-public/
 
 extra_css:
   - Stylesheets/Extra.css

@@ -19,7 +19,7 @@ hide:
 
 <div class="project-hero__buttons" markdown>
 
-[:material-brain: ML Platform](https://ysh-research.github.io/ml-platform/){ .md-button .md-button--primary } [:material-trophy-outline: OOD Challenge](../../Projects/E2E/OOD-Reasoning-Challenge-2026/OOD-Reasoning-Challenge-2026.md){ .md-button } <span class="md-button is-soon">:fontawesome-brands-github: Code (soon)</span>
+[:material-brain: ML Platform](https://ysh-research.github.io/YSH-research-ml-platform-public/){ .md-button .md-button--primary } [:material-trophy-outline: OOD Challenge](../../Projects/E2E/OOD-Reasoning-Challenge-2026/OOD-Reasoning-Challenge-2026.md){ .md-button } <span class="md-button is-soon">:fontawesome-brands-github: Code (soon)</span>
 
 </div>
 
@@ -83,7 +83,7 @@ The whole pipeline was rehearsed on public driving data before the real vehicle.
 ## Records
 
 Runs are logged in my experiment hub. A public copy with the settings and code links
-(result values hidden) is at [ML Platform](https://ysh-research.github.io/ml-platform/).
+(result values hidden) is at [ML Platform](https://ysh-research.github.io/YSH-research-ml-platform-public/).
 
 <figure class="figure-slot">
 <div class="figure-slot__box">Figure: experiment hub</div>
